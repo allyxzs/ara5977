@@ -1,0 +1,10 @@
+name: ara5977
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Fences, Roads & Improvements Chronicler — Diary of property works and repairs (ARA 5977, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5977:
+    main: src/main.cr
