@@ -1,0 +1,33 @@
+{
+ "n": 5977,
+ "name": "Fences, Roads & Improvements Chronicler",
+ "function": "Diary of property works and repairs",
+ "palette": "#219ebc",
+ "layout": "rows",
+ "port": 59770,
+ "defaults": [
+  54.0,
+  13.5,
+  3.0,
+  6.0
+ ],
+ "result": [
+  40.5,
+  6.75,
+  31.5,
+  25.0
+ ],
+ "inputs": [
+  "Field events to record (fence and road tasks)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M22 30 v64 M60 22 v72 M98 30 v64 M14 48 h92 M14 74 h92\" stroke=\"#219ebc\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
